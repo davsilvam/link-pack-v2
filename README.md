@@ -1,5 +1,8 @@
 # Link Pack
 
+> [!NOTE]
+> Projeto de estudo de 2023, arquivado e sem manutenção. O site saiu do ar.
+
 <img src="./.github/banner.png" />
 
 ## :bookmark: **Sumário**
@@ -18,10 +21,6 @@
 ## :evergreen_tree: **Sobre o Projeto**
 
 O Link Pack é um agregador de links inspirado no [Linktree](https://linktr.ee). Ele serve para facilitar o fluxo do meu instagram para minhas demais redes, além de apresentar uma página de projetos.
-
-<p align="center">
-   <a href="https://linkpack.vercel.app">Veja o projeto completo aqui.</a>
-</p>
 
 ## :art: **Visual do Projeto**
 
@@ -91,6 +90,6 @@ Esse projeto está sob a [licença MIT](https://github.com/davsilvam/link-pack-v
 
 Feito com 🤍 e ☕ por <a href="https://www.linkedin.com/in/davsilvam/">David Silva</a>.
 
-> [Portfólio](https://davidsilvam.vercel.app) &nbsp;&middot;&nbsp;
+> [Portfólio](https://davsilvam.com.br) &nbsp;&middot;&nbsp;
 > GitHub [@davsilvam](https://github.com/davsilvam) &nbsp;&middot;&nbsp;
 > Instagram [@davsilvam_](https://www.instagram.com/davsilvam_/)
